@@ -1,0 +1,8 @@
+{
+  "input_file": "C:\\Users\\David\\Documents\\Cursos\\Temario_especializacion_ciencia_de_datos\\3-Programacion_para_ciencia_de_datos_Python_y_SQL\\ETL_con_Python-PowerBI\\Ejer_2_AutomETL\\VentaComidasRapidas.csv",
+  "delimiter": ",",
+  "encoding": "utf-8",
+  "has_header": true,
+  "output_file": "C:\\Users\\David\\Documents\\Cursos\\Temario_especializacion_ciencia_de_datos\\3-Programacion_para_ciencia_de_datos_Python_y_SQL\\ETL_con_Python-PowerBI\\Ejer_2_AutomETL\\Salida_Excel.xlsx",
+  "log_file": "C:\\Users\\David\\Documents\\Cursos\\Temario_especializacion_ciencia_de_datos\\3-Programacion_para_ciencia_de_datos_Python_y_SQL\\ETL_con_Python-PowerBI\\Ejer_2_AutomETL\\Logs\\log_ejer2.txt"
+}

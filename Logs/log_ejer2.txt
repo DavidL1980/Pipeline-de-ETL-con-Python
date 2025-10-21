@@ -1,0 +1,11 @@
+2025-09-09 20:37:31,598 - ETL_Logger - INFO - 🚀 Iniciando pipeline ETL
+2025-09-09 20:37:31,599 - ETL_Logger - INFO - 📂 Extrayendo datos desde: C:\Users\David\Documents\Cursos\Temario_especializacion_ciencia_de_datos\3-Programacion_para_ciencia_de_datos_Python_y_SQL\ETL_con_Python-PowerBI\Ejer_2_AutomETL\VentaComidasRapidas.csv
+2025-09-09 20:37:31,603 - ETL_Logger - INFO - ✅ Datos extraídos con forma: (1000, 10)
+2025-09-09 20:37:31,604 - ETL_Logger - INFO - 🔄 Iniciando transformación de datos
+2025-09-09 20:37:31,607 - ETL_Logger - INFO - 📅 Columna 'date' convertida a datetime
+2025-09-09 20:37:31,620 - ETL_Logger - INFO - 🔢 Columnas numéricas convertidas
+2025-09-09 20:37:31,621 - ETL_Logger - WARNING - ⚠️ El DataFrame contiene 704 valores nulos, eliminando filas
+2025-09-09 20:37:31,623 - ETL_Logger - INFO - ✅ Transformación completada
+2025-09-09 20:37:31,623 - ETL_Logger - INFO - 💾 Guardando datos en: C:\Users\David\Documents\Cursos\Temario_especializacion_ciencia_de_datos\3-Programacion_para_ciencia_de_datos_Python_y_SQL\ETL_con_Python-PowerBI\Ejer_2_AutomETL\Salida_Excel.xlsx
+2025-09-09 20:37:31,951 - ETL_Logger - INFO - ✅ Datos cargados correctamente
+2025-09-09 20:37:31,951 - ETL_Logger - INFO - 🎉 Pipeline ETL finalizado con éxito
